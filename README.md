@@ -66,6 +66,7 @@
 
 • I love Shigadabi very much. 
 
+• I LOVE coding, even though it pisses me off sometimes... yikes
 
 • Fandoms I'm in or at least know about; MHA, KNY, Sonic The Hedgehog, Enept Villainess, Weak Hero, Maze Runner, Avengers(still watching), Roblox, Minecraft, Gacha, Squid Game, and a lot more.
  
