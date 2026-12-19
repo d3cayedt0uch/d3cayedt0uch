@@ -108,7 +108,7 @@
    </details> 
 
 <img width="1000" height="310" alt="1000006857" src="https://github.com/user-attachments/assets/0f67552d-f753-4dd8-8b19-093857ed9733" />
-<h1 align="center">𝗚𝗮𝗺𝗲 𝗢𝘃𝗲𝗿,  𝗡𝗣𝗖</h1>
+<h1 align="center">𝗚𝗮𝗺𝗲 𝗢𝘃𝗲𝗿,  𝗡𝗼𝗼𝗯𝘀</h1>
 
 ᵗᶜʰ, ˡᵒˢᵉʳ
 
