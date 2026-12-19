@@ -1,16 +1,106 @@
-## Hi there 👋
+<img width="1000" height="209" alt="1000006852" src="https://github.com/user-attachments/assets/596819e9-ff5e-4375-af08-c375c83ef8dd" />
 
-<!--
-**d3cayedt0uch/d3cayedt0uch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ㅤ𓎢𓎟𓎡ㅤㅤㅤㅤㅤㅤㅤㅤ︶︶
+<h1 align="center">𝗪𝗲𝗹𝗰𝗼𝗺𝗲  𝗧𝗼  𝗠𝘆 𝗣𝗿𝗼𝗳𝗶𝗹𝗲,  𝗡𝗣𝗖'𝘀</h1>
 
-Here are some ideas to get you started:
+ㅤㅤ𓉸ྀིㅤ.ㅤ⌣ <sub>🄿ony  🅃own's  🅂higaraki (+Dabi) 🄲osplayer </sub>ㅤ⌣⌣ㅤ◞ ྀི
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+ㅤㅤㅤㅤㅤㅤㅤㅤ ‿◞ㅤ ͝ ︶ㅤㅤ ྀི 𓈒ֺֺㅤ ۪︶ׅ݁𓈒　ㅤㅤㅤ‿◞ㅤ ͝͝ㅤㅤ ︶ ྀི ㅤ𓈒ֺ ۪ㅤ︶ׅ݁𓈒　
+
+
+<img width="150" height="150" alt="1000006855" src="https://github.com/user-attachments/assets/910ab629-47dd-480b-86f4-c2bc7904e655" />
+
+
+<img width="200" height="200" alt="1000006853" src="https://github.com/user-attachments/assets/e569f066-0c7c-4cb3-9f2b-29727cb6e315" />
+
+
+<img width="150" height="150" alt="1000006854" src="https://github.com/user-attachments/assets/727dc549-be8f-40ed-9b7c-123a98b84958" />
+ㅤ
+ㅤ
+
+ㅤㅤㅤ╰♡ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ◟ . ◞˙ ୨♡ৎ ˙◟ . ◞
+
+ㅤㅤㅤㅤJust be respectful alr? I block freely. 
+
+<details align="center">
+<summary><u>✦ <ins>𝗜𝗻𝘁𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻</ins> ✦</u></summary>
+<br>
+<p>• I go by the name Kats, Asher or just Ash. 
+  
+  • I go by any pronouns but he/they preferred. 
+  
+  • My top favorite characters are Shigaraki, Dabi and Bakugo, I love them very much. 
+  
+  • Shawarma is my favorite food, they're so delicious.
+  
+  • Fandoms I'm in or at least know about; MHA, KNY, Sonic The Hedgehog, Enept Villainess, Weak Hero, Maze Runner, Avengers(still watching),  <p
+  </details> 
+
+  ㅤㅤㅤㅤㅤㅤㅤ𓏴𓏴ㅤㅤㅤㅤㅤㅤㅤ红﹒ㅤㅤㅤㅤㅤㅤㅤㅤ︶︶ ྀི༷♡ ྀི༷︶︶ㅤㅤㅤㅤㅤㅤ︶︶
+
+<details align="center">
+<summary><u>✦ <ins>𝗔𝗯𝗼𝘂𝘁 𝗠𝗲</ins> ✦</u></summary>
+<br>
+<p>• I'm someone who gets easily irritated and frustrated at things or people who genuinely just annoys me.
+  
+• I usually envy things or even people easily due to certain things which I do not understand why I feel this way. 
+ 
+• <p>
+</details> 
+
+
+ ㅤㅤㅤㅤㅤ   ⩇⩇    ᭡   ㅤㅤㅤㅤ⟢ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𐂯ྀིㅤㅤㅤㅤㅤㅤㅤ⼺
+
+ <details align="center">
+<summary><u>✦ <ins>𝗱𝗻𝗶 𝗰𝗿𝗶𝘁𝗲𝗿𝗶𝗮</ins> ✦</u></summary>
+<br>
+<p>• 𝗧.𝗥.𝗔.𝗦.𝗛
+  
+<sub>Transphobic, Racist, Ableist, Sexist, Homophobic. Just block me omfg.</sub>
+   
+• 𝗧𝗼𝘅𝗶𝗰  𝗦𝗵𝗶𝗽𝗽𝗲𝗿𝘀
+   
+   <sub>I don't care what your favorite ship is, if you're straight up toxic just don't interact with me./sub>
+
+• 𝗟𝗼𝘃𝗲  𝗕𝗼𝗺𝗯𝗲𝗿𝘀
+   
+ <sub>For anyone who just gives you all their attention just for them to leave, genuinely just never interact with me.</sub>
+
+• 𝗥𝗮𝗴𝗲𝗯𝗮𝗶𝘁𝗲𝗿𝘀/𝗜𝗺𝗺𝗮𝘁𝘂𝗿𝗲  𝗣𝗲𝗼𝗽𝗹𝗲
+
+ <sub>I do not like insensitive ragebaiters who just pushes things to far, I despise immature people who are really just immature for no reason and don't talk things out instead of properly communicating.</sub>
+
+• 𝗛𝗼𝘁𝘄𝗶𝗻𝗴𝘀 (𝗗𝗮𝗯𝗶 𝘅 𝗛𝗮𝘄𝗸𝘀) 
+<sub>I dislike Hotwings very much. I don't really care if you like or ship them since I'm fine with you if you don't bring it up in conversations with me. I'm okay with Hawks or Dabi (if I'm cosplaying as Hawks) cosplayers to cuddle with me as long as you ask or you're a friend/close of mine.</sub>
+   </sub><
+   </details> 
+
+<img width="1000" height="310" alt="1000006857" src="https://github.com/user-attachments/assets/0f67552d-f753-4dd8-8b19-093857ed9733" />
+<h1 align="center">𝗚𝗮𝗺𝗲 𝗢𝘃𝗲𝗿,  𝗡𝗣𝗖</h1>
+
+ᵗᶜʰ, ˡᵒˢᵉʳ
+
+ㅤㅤㅤ<sub>always  w2i  with  me  or  if  you  wanna  interact</sub>
+
+♡╯ㅤㅤㅤㅤI suggest you to interact with me first if you wanna say anything since I'm not really good at starting conversations, it can be awkward when talking with me for the first time, though if we know each other enough then I might be able to be the one who talks first. 
+
+ㅤㅤ ᥩ ´ ᩳ `⠀ྀི ܸ
+
+ㅤㅤㅤㅤㅤc+h  freely  unless  dni/dniuid/dniuf/dniuis  is active
+ㅤ
+  ㅤㅤㅤㅤㅤ さৎ  ㅤㅤ.‿୨˚̣̣̣͙୧‿.ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ︶︶
+
+ 
+<img width="250" height="250" alt="1000006862" src="https://github.com/user-attachments/assets/c154c845-c641-4ff9-ab55-20a6ba431c70" />
+ʷʰᵃᵗᵉᵛᵉʳ... 
+ㅤㅤㅤ︶︶︶ㅤㅤㅤㅤㅤㅤㅤ𓎢𓎟𓎡
+
+<details align="center">
+  <summary><u> <ins>それだけでよかったの?...</ins> </u></summary>
+  <br>
+  <p>That's All It Took?...<p>
+  </details> 
+
+
+<img width="500" height="500" alt="1000006861" src="https://github.com/user-attachments/assets/61f8ac13-4262-4bee-88a8-7adb9c434917" />
