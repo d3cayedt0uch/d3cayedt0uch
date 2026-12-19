@@ -31,6 +31,8 @@
   • I go by any pronouns but he/they preferred. 
   
   • My top favorite characters are Shigaraki, Dabi and Bakugo, I love them very much. 
+
+  • I kin to Shigaraki very much, I love him. (Psychkin)
   
   • Shawarma is my favorite food, they're so delicious.
   
@@ -57,7 +59,7 @@
 <br>
 <p>• 𝗧.𝗥.𝗔.𝗦.𝗛
   
-<sub>Transphobic, Racist, Ableist, Sexist, Homophobic. Just block me omfg.</sub>
+<sub>Transphobic, Racist, Ableist, Sexist, Homophobic.</sub>
    
 • 𝗧𝗼𝘅𝗶𝗰  𝗦𝗵𝗶𝗽𝗽𝗲𝗿𝘀
    
