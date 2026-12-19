@@ -3,6 +3,10 @@
 ㅤ𓎢𓎟𓎡ㅤㅤㅤㅤㅤㅤㅤㅤ︶︶
 <h1 align="center">𝗪𝗲𝗹𝗰𝗼𝗺𝗲  𝗧𝗼  𝗠𝘆 𝗣𝗿𝗼𝗳𝗶𝗹𝗲,  𝗡𝗣𝗖'𝘀</h1>
 
+ㅤㅤㅤㅤㅤㅤㅤㅤ𝗪𝗵𝗮𝘁   𝗮  𝗷𝗲𝗿𝗸   .    ✦   𝗟𝗼𝘀𝗲𝗿𝗮𝗸𝗶  
+
+
+
 ㅤㅤ𓉸ྀིㅤ.ㅤ⌣ <sub>🄿ony  🅃own's  🅂higaraki (+Dabi) 🄲osplayer </sub>ㅤ⌣⌣ㅤ◞ ྀི
 
 
@@ -21,7 +25,7 @@
 
 ㅤㅤㅤ╰♡ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ◟ . ◞˙ ୨♡ৎ ˙◟ . ◞
 
-ㅤㅤㅤㅤJust be respectful alr? I block freely. 
+ㅤㅤㅤㅤI block freely if so.
 
 <details align="center">
 <summary><u>✦ <ins>𝗜𝗻𝘁𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻</ins> ✦</u></summary>
@@ -36,12 +40,14 @@
   
   
   • My top favorite characters are Shigaraki, Dabi and Bakugo, I love them very much. 
+
+  • I'm someone who curses mildly. 
+ 
+
+  • I'm the type to be laid-back, lazy-like, carefree, or be flirty at certain friends,(Boundaries can be adjusted, just tell me if you don't like any flirty remarks) 
   
 
-  • I'm the type to be laid-back, lazy-like, carefree, or be flirty at certain friends (Boundaries can be adjusted, just tell me if you don't like any flirty remarks) 
-  
-
-  • I'm the type to give general nicknaming, yes I would call you a jerk, moron, etc. (as a joke, for friends, or simply tell me if you don't wanna be called like that)<p
+  • I give general nicknaming, yes I would call you a jerk, moron, etc. (as a joke, for friends, or simply tell me if you don't wanna be called like that)<p
   </details> 
 
   ㅤㅤㅤㅤㅤㅤㅤ𓏴𓏴ㅤㅤㅤㅤㅤㅤㅤ红﹒ㅤㅤㅤㅤㅤㅤㅤㅤ︶︶ ྀི༷♡ ྀི༷︶︶ㅤㅤㅤㅤㅤㅤ︶︶
@@ -61,14 +67,18 @@
 • Shawarma is my favorite food, they're so delicious.
 
 
-• I can be quite blunt and straightforward sometimes.
+• I can be quite blunt, straightforward and sarcastic sometimes.
 
 
-• I love Shigadabi very much. 
+• I'm not exactly good at handling conversations since I don't understand shit in topics, especially if your referencing anything.
+
+• Shigadabi is my favorite ship, yums... 
+
 
 • I LOVE coding, even though it pisses me off sometimes... yikes
 
-• Fandoms I'm in or at least know about; MHA, KNY, Sonic The Hedgehog, Enept Villainess, Weak Hero, Maze Runner, Avengers(still watching), Roblox, Minecraft, Gacha, Squid Game, and a lot more.
+
+• Fandoms I'm in or at least know about; MHA, KNY, Sonic The Hedgehog, Enept Villainess, Weak Hero, Maze Runner, Avengers(still watching), 4saken(used to be in this fandom, I don't support the devs), Roblox, Minecraft, Gacha, Squid Game, and a lot more.
  
 • <p>
 </details> 
@@ -76,7 +86,6 @@
 
  ㅤㅤㅤㅤㅤ   ⩇⩇    ᭡   ㅤㅤㅤㅤ⟢ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𐂯ྀིㅤㅤㅤㅤㅤㅤㅤ⼺
 
-(Warning;There may be some topics that can make you uncomfortable in the end, censored.) 
 
  <details align="center">
 <summary><u>✦ <ins>𝗱𝗻𝗶 𝗰𝗿𝗶𝘁𝗲𝗿𝗶𝗮</ins> ✦</u></summary>
@@ -91,7 +100,7 @@
 
 • 𝗟𝗼𝘃𝗲  𝗕𝗼𝗺𝗯𝗲𝗿𝘀
    
- <sub>For anyone who just gives you all their attention just for them to leave, genuinely just never interact with me.</sub>
+ <sub>For anyone who just gives you all their attention just for them to leave, genuinely don't ever interact with me.</sub>
 
 • 𝗥𝗮𝗴𝗲𝗯𝗮𝗶𝘁𝗲𝗿𝘀/𝗜𝗺𝗺𝗮𝘁𝘂𝗿𝗲  𝗣𝗲𝗼𝗽𝗹𝗲
 
@@ -103,7 +112,7 @@
 
 • 𝗜𝗻𝘀𝗲𝗻𝘀𝗶𝘁𝗶𝘃𝗲 𝗝𝗼𝗸𝗲𝘀
 
-<sub>I don't appreciate any insensitive jokes, such as about s@, r4pe, $h, or any explicit jokes, including unnecessary s3xual jokes which I can be flirty but not explicit nsfw. (Note, I'm a minor myself.) 
+<sub>I don't appreciate any insensitive jokes, such as about sa, r4pe, sh, or any explicit jokes, including unnecessary sexual jokes which I can be flirty but not explicit nsfw.
 
    </sub><
    </details> 
@@ -111,7 +120,9 @@
 <img width="1000" height="310" alt="1000006857" src="https://github.com/user-attachments/assets/0f67552d-f753-4dd8-8b19-093857ed9733" />
 <h1 align="center">𝗚𝗮𝗺𝗲 𝗢𝘃𝗲𝗿,  𝗡𝗼𝗼𝗯𝘀</h1>
 
-ᵗᶜʰ, ˡᵒˢᵉʳ
+ᵗᶜʰ, ˡᵒˢᵉʳㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤₜᵣᵧ  ₐ𝓰ₐᵢₙ  .. 
+
 
 ㅤㅤㅤ<sub>always  w2i  with  me  or  if  you  wanna  interact</sub>
 
@@ -135,4 +146,9 @@
   </details> 
 
 
+ㅤㅤㅤㅤㅤㅤ꒰ྀི　ㅤㅤㅤㅤㅤㅤㅤ⌣⌣ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ红
+
+<h2 align="center"><s>𝙏𝙚𝙣𝙠𝙤</s> 𝗡𝗼... 𝗜𝘁'𝘀  𝗧𝗼𝗺𝘂𝗿𝗮  𝗦𝗵𝗶𝗴𝗮𝗿𝗮𝗸𝗶</h2>
+
+ㅤㅤㅤㅤㅤㅤㅤㅤꢾ𓍢ִ໋　ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤılılㅤㅤㅤㅤㅤㅤㅤㅤ𐔌՞ ܸ. ˬ. ܸ՞𐦯 
 <img width="500" height="500" alt="1000006861" src="https://github.com/user-attachments/assets/61f8ac13-4262-4bee-88a8-7adb9c434917" />
