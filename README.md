@@ -55,13 +55,13 @@
 • I usually envy things or even people easily due to certain things which I do not understand why I feel this way. 
 
 
-• I kin to Shigaraki very much, I love him. (Psychkin)
+• I kin to Shigaraki very much, I'm literally him. (Psychkin/Fictkon)
 
   
 • Shawarma is my favorite food, they're so delicious.
 
 
-• I can be quite blunt and straightforward sometimes
+• I can be quite blunt and straightforward sometimes.
 
 
 • I love Shigadabi very much. 
@@ -87,7 +87,7 @@
    
 • 𝗧𝗼𝘅𝗶𝗰  𝗦𝗵𝗶𝗽𝗽𝗲𝗿𝘀
    
-   <sub>I don't care what your favorite ship is, if you're straight up toxic just don't interact with me./sub>
+   <sub>I don't care what your favorite ship is, if you're straight up toxic just don't interact with me.</sub>
 
 • 𝗟𝗼𝘃𝗲  𝗕𝗼𝗺𝗯𝗲𝗿𝘀
    
@@ -95,7 +95,7 @@
 
 • 𝗥𝗮𝗴𝗲𝗯𝗮𝗶𝘁𝗲𝗿𝘀/𝗜𝗺𝗺𝗮𝘁𝘂𝗿𝗲  𝗣𝗲𝗼𝗽𝗹𝗲
 
- <sub>I do not like insensitive ragebaiters who just pushes things to far, I despise immature people who are really just immature for no reason and don't talk things out instead of properly communicating.</sub>
+ <sub>I do not like insensitive ragebaiters who just pushes things to far, and I despise people who are really just immature for no reason and don't talk things out instead of properly communicating.</sub>
 
 • 𝗛𝗼𝘁𝘄𝗶𝗻𝗴𝘀 (𝗗𝗮𝗯𝗶 𝘅 𝗛𝗮𝘄𝗸𝘀) 
 
