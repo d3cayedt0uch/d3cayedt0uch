@@ -97,9 +97,9 @@
 ㅤㅤㅤ︶︶︶ㅤㅤㅤㅤㅤㅤㅤ𓎢𓎟𓎡
 
 <details align="center">
-  <summary><u> <ins>それだけでよかったの?...</ins> </u></summary>
+  <summary><u> <ins>すべては、時をかけて、少しずつ積み重なっていく……。単純な話だろ？　お前が理解しようがしまいが、どうでもいい。それこそが、俺たちを……英雄や悪党にしているものなんだ。</ins> </u></summary>
   <br>
-  <p>That's All It Took?...<p>
+  <p>It all builds up, little by little, over time... Simple enough, yeah? I don't care if you understand. That's what makes us... heroes and villains.<p>
   </details> 
 
 
