@@ -27,6 +27,8 @@
 
 ㅤㅤㅤㅤI block freely if so.
 
+               just click the underlined text
+
 <details align="center">
 <summary><u>✦ <ins>𝗜𝗻𝘁𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻</ins> ✦</u></summary>
 <br>
