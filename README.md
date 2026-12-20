@@ -25,7 +25,11 @@
 
 ㅤㅤㅤ╰♡ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ◟ . ◞˙ ୨♡ৎ ˙◟ . ◞
 
-ㅤㅤㅤㅤI block freely if so.
+ㅤㅤㅤㅤI block freely if so. 
+
+<sub>I kin heavily to Tomura Shigaraki, I identify as him but not spiritually. </sub>
+
+ㅤㅤㅤㅤㅤㅤㅤ𓏴𓏴ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𓎢𓎟𓎡ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⟢
 
                just click the underlined text
 
@@ -59,26 +63,24 @@
 <p>• I'm someone who gets easily irritated and frustrated at things or people who genuinely just annoys me.
   
   
-• I usually envy things or even people easily due to certain things which I do not understand why I feel this way. 
+• I usually envy things or even people easily due to certain things, I'm an easy-jealous person.
 
 
-• I kin to Shigaraki very much, I'm literally him. (Psychkin/Fictkon)
-
-  
-• Shawarma is my favorite food, they're so delicious.
+• I kin to Shigaraki very much, I'm literally him. (Psychkin/Fictkon/etc)
 
 
-• I can be quite blunt, straightforward and sarcastic sometimes.
+• I can be quite blunt, straightforward and sarcastic sometimes. I'm quite confrontational if there's anything going on.
 
 
 • I'm not exactly good at handling conversations since I don't understand shit in topics, especially if your referencing anything.
 
+
 • I'm socially awkward, I do struggle to come up with responses or topics to talk about. 
 
-• Shigadabi is my favorite ship, yums... 
+• I'm a really selective person, I'm quite picky and selective of a lot of things.
 
 
-• I LOVE coding, even though it pisses me off sometimes... yikes
+• My mood changes a lot, often on dni or so, I can't exactly handle my emotions very well.
 
 
 • Fandoms I'm in or at least know about; MHA, KNY, Sonic The Hedgehog, Enept Villainess, Weak Hero, Maze Runner, Avengers(still watching), 4saken(I don't support the devs), Roblox, Minecraft, Gacha, Squid Game, and a lot more.</p>
@@ -144,7 +146,8 @@
 ㅤㅤㅤㅤㅤㅤIf you feel like I'm ignoring you or not responding, it's either I'm feeling awkward or offtab which I take quite long to respond. Feel free to interact. 
 
 
-ㅤㅤ ᥩ ´ ᩳ `⠀ྀི ܸ
+ㅤㅤ ᥩ  ´ ᩳ `⠀ྀི ܸ
+
 
 ㅤㅤㅤㅤㅤc+h  freely  unless  dni/dniuid/dniuf/dniuis  is active. 
 ㅤ
