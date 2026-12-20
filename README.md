@@ -47,7 +47,7 @@
   • I'm the type to be laid-back, lazy-like, carefree, or be flirty at certain friends,(Boundaries can be adjusted, just tell me if you don't like any flirty remarks) 
   
 
-  • I give general nicknaming, yes I would call you a jerk, moron, etc. (as a joke, for friends, or simply tell me if you don't wanna be called like that)<p
+  • I give general nicknaming, yes I would call you a jerk, moron, etc. (as a joke, for friends, or simply tell me if you don't wanna be called like that)</p>
   </details> 
 
   ㅤㅤㅤㅤㅤㅤㅤ𓏴𓏴ㅤㅤㅤㅤㅤㅤㅤ红﹒ㅤㅤㅤㅤㅤㅤㅤㅤ︶︶ ྀི༷♡ ྀི༷︶︶ㅤㅤㅤㅤㅤㅤ︶︶
@@ -72,20 +72,22 @@
 
 • I'm not exactly good at handling conversations since I don't understand shit in topics, especially if your referencing anything.
 
+• I'm socially awkward, I do struggle to come up with responses or topics to talk about. 
+
 • Shigadabi is my favorite ship, yums... 
 
 
 • I LOVE coding, even though it pisses me off sometimes... yikes
 
 
-• Fandoms I'm in or at least know about; MHA, KNY, Sonic The Hedgehog, Enept Villainess, Weak Hero, Maze Runner, Avengers(still watching), 4saken(used to be in this fandom, I don't support the devs), Roblox, Minecraft, Gacha, Squid Game, and a lot more.
- 
-• <p>
+• Fandoms I'm in or at least know about; MHA, KNY, Sonic The Hedgehog, Enept Villainess, Weak Hero, Maze Runner, Avengers(still watching), 4saken(used to be in this fandom, I don't support the devs), Roblox, Minecraft, Gacha, Squid Game, and a lot more.</p>
 </details> 
 
 
  ㅤㅤㅤㅤㅤ   ⩇⩇    ᭡   ㅤㅤㅤㅤ⟢ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𐂯ྀིㅤㅤㅤㅤㅤㅤㅤ⼺
 
+
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤᵈᵒ  ⁿᵒᵗ  ᶦⁿᵗᵉʳᵃᶜᵗ  ᶦᶠ  ʸᵒᵘ ᶠᶦᵗ ᵃⁿʸ ᵒᶠ ᵗʰᵉ ᶠᵒˡˡᵒʷᶦⁿᵍˢ ᵘⁿᵈᵉʳ ᵗʰᵉ  ᵈⁿᶦ ᶜʳᶦᵗᵉʳᶦᵃ
 
  <details align="center">
 <summary><u>✦ <ins>𝗱𝗻𝗶 𝗰𝗿𝗶𝘁𝗲𝗿𝗶𝗮</ins> ✦</u></summary>
@@ -112,9 +114,16 @@
 
 • 𝗜𝗻𝘀𝗲𝗻𝘀𝗶𝘁𝗶𝘃𝗲 𝗝𝗼𝗸𝗲𝘀
 
-<sub>I don't appreciate any insensitive jokes, such as about sa, r4pe, sh, or any explicit jokes, including unnecessary sexual jokes which I can be flirty but not explicit nsfw.
+<sub> hard dni if you make any insensitive jokes, such as about sa, r4pe, sh, or any explicit jokes, including unnecessary sexual jokes which I can be flirty but not explicit nsfw.</sub>
 
-   </sub><
+• 𝗛𝘆𝗽𝗼𝗰𝗿𝗶𝘁𝗲𝘀
+
+<sub>Do not interact if you attack others for things you secretly excuse in yourself or your mutuals.</sub>
+
+• 𝗗𝗿𝗮𝗺𝗮/𝗧𝗼𝘅𝗶𝗰𝗶𝘁𝘆
+
+<sub>Do not ever involve or claim me in any dramas whatsoever, I do not appreciate in getting into any dramas, if I had done or support something problematic that I am oblivious about—just privately talk to me instead of making assumptions.</sub></p>
+
    </details> 
 
 <img width="1000" height="310" alt="1000006857" src="https://github.com/user-attachments/assets/0f67552d-f753-4dd8-8b19-093857ed9733" />
@@ -128,9 +137,15 @@
 
 ♡╯ㅤㅤㅤㅤI suggest you to interact with me first if you wanna say anything since I'm not really good at starting conversations, it can be awkward when talking with me for the first time, though if we know each other enough then I might be able to be the one who talks first. 
 
+ㅤㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤさㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𓎢𓎟𓎡
+
+ㅤㅤㅤㅤㅤㅤIf you feel like I'm ignoring you or not responding, it's either I'm feeling awkward or offtab which I take quite long to respond. Feel free to interact. 
+
+
 ㅤㅤ ᥩ ´ ᩳ `⠀ྀི ܸ
 
-ㅤㅤㅤㅤㅤc+h  freely  unless  dni/dniuid/dniuf/dniuis  is active
+ㅤㅤㅤㅤㅤc+h  freely  unless  dni/dniuid/dniuf/dniuis  is active. 
 ㅤ
   ㅤㅤㅤㅤㅤ さৎ  ㅤㅤ.‿୨˚̣̣̣͙୧‿.ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ︶︶
 
