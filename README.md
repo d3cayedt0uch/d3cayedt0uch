@@ -3,7 +3,7 @@
 ㅤ𓎢𓎟𓎡ㅤㅤㅤㅤㅤㅤㅤㅤ︶︶
 <h1 align="center">𝗪𝗲𝗹𝗰𝗼𝗺𝗲  𝗧𝗼  𝗠𝘆 𝗣𝗿𝗼𝗳𝗶𝗹𝗲,  𝗡𝗣𝗖'𝘀</h1>
 
-ㅤㅤㅤㅤㅤㅤㅤㅤ𝗪𝗵𝗮𝘁   𝗮  𝗷𝗲𝗿𝗸   .    ✦   𝗟𝗼𝘀𝗲𝗿𝗮𝗸𝗶  
+ㅤㅤㅤㅤㅤㅤㅤㅤ𝗪𝗵𝗮𝘁   𝗮  𝗷𝗲𝗿𝗸   .    ✦   𝗟𝗼𝘀𝗲𝗿𝗮𝗸𝗶  (MHA//Multifanfom)
 
 
 
@@ -37,12 +37,11 @@
   
   
   • I go by any pronouns but he/they preferred. 
-  
-  
-  • My top favorite characters are Shigaraki, Dabi and Bakugo, I love them very much. 
 
-  • I'm someone who curses mildly. 
- 
+• I'm someone who cursed mildly. 
+  
+  • My favorite characters are Shigaraki, Dabi, Bakugo, Toga, Aizawa, Mirko, and Hawks. In other fandoms, I also love/like Two Time, Shedletsky, 1x4, Itrapped, Sonic, Silver, Shadow, Harry Potter, Tom Riddle, Hermione Granger, Luna Lovegood, Zuko, Toph, Korra, Namgyu, Semi, Wednesday, Bianca, Agnes, Muzan, Doma, Kokushibo, Abaddon, and a lot more. 
+  
 
   • I'm the type to be laid-back, lazy-like, carefree, or be flirty at certain friends,(Boundaries can be adjusted, just tell me if you don't like any flirty remarks) 
   
@@ -80,7 +79,7 @@
 • I LOVE coding, even though it pisses me off sometimes... yikes
 
 
-• Fandoms I'm in or at least know about; MHA, KNY, Sonic The Hedgehog, Enept Villainess, Weak Hero, Maze Runner, Avengers(still watching), 4saken(used to be in this fandom, I don't support the devs), Roblox, Minecraft, Gacha, Squid Game, and a lot more.</p>
+• Fandoms I'm in or at least know about; MHA, KNY, Sonic The Hedgehog, Enept Villainess, Weak Hero, Maze Runner, Avengers(still watching), 4saken(I don't support the devs), Roblox, Minecraft, Gacha, Squid Game, and a lot more.</p>
 </details> 
 
 
@@ -106,7 +105,7 @@
 
 • 𝗥𝗮𝗴𝗲𝗯𝗮𝗶𝘁𝗲𝗿𝘀/𝗜𝗺𝗺𝗮𝘁𝘂𝗿𝗲  𝗣𝗲𝗼𝗽𝗹𝗲
 
- <sub>I do not like insensitive ragebaiters who just pushes things to far, and I despise people who are really just immature for no reason and don't talk things out instead of properly communicating.</sub>
+ <sub>I do not like insensitive ragebaiters who just pushes things too far and make excuses that it's a joke or part of their humor, I despise people who are really just immature for no reason and don't talk things out instead of properly communicating.</sub>
 
 • 𝗛𝗼𝘁𝘄𝗶𝗻𝗴𝘀 (𝗗𝗮𝗯𝗶 𝘅 𝗛𝗮𝘄𝗸𝘀) 
 
@@ -122,7 +121,7 @@
 
 • 𝗗𝗿𝗮𝗺𝗮/𝗧𝗼𝘅𝗶𝗰𝗶𝘁𝘆
 
-<sub>Do not ever involve or claim me in any dramas whatsoever, I do not appreciate in getting into any dramas, if I had done or support something problematic that I am oblivious about—just privately talk to me instead of making assumptions.</sub></p>
+<sub>Do not ever involve or claim me in any dramas whatsoever, I do not appreciate in getting into any dramas, if I had done or support something problematic that I am oblivious about then just privately talk to me instead of making assumptions.</sub></p>
 
    </details> 
 
