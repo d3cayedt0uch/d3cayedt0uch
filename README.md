@@ -44,7 +44,7 @@
   
   • I go by any pronouns but he/they preferred. 
 
-• I'm someone who cursed mildly. 
+• I'm someone who curses mildly. 
   
   • My favorite characters are Shigaraki, Dabi, Bakugo, Toga, Aizawa, Mirko, and Hawks. In other fandoms, I also love/like Two Time, Shedletsky, 1x4, Itrapped, Sonic, Silver, Shadow, Harry Potter, Tom Riddle, Hermione Granger, Luna Lovegood, Zuko, Toph, Korra, Namgyu, Semi, Wednesday, Bianca, Agnes, Muzan, Doma, Kokushibo, Abaddon, and a lot more. 
   
