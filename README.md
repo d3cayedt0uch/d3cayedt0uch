@@ -60,28 +60,9 @@
 <details align="center">
 <summary><u>✦ <ins>𝗔𝗯𝗼𝘂𝘁 𝗠𝗲</ins> ✦</u></summary>
 <br>
-<p>• I'm someone who gets easily irritated and frustrated at things or people who genuinely just annoys me.
-  
-  
-• I usually envy things or even people easily due to certain things, I'm an easy-jealous person.
+<p>• I kin to Shigaraki very much, I'm literally him. (Psychkin/Fictkon/etc)
 
-
-• I kin to Shigaraki very much, I'm literally him. (Psychkin/Fictkon/etc)
-
-
-• I can be quite blunt, straightforward and sarcastic sometimes. I'm quite confrontational if there's anything going on.
-
-
-• I'm not exactly good at handling conversations since I don't understand shit in topics, especially if your referencing anything.
-
-
-• I'm socially awkward, I do struggle to come up with responses or topics to talk about. 
-
-• I'm a really selective person, I'm quite picky and selective of a lot of things.
-
-
-• My mood changes a lot, often on dni or so, I can't exactly handle my emotions very well.
-
+• I really love cold weather, such as gloomy or rainy days, especially when it's foggy. 
 
 • Fandoms I'm in or at least know about; MHA, KNY, Sonic The Hedgehog, Enept Villainess, Weak Hero, Maze Runner, Avengers(still watching), 4saken(I don't support the devs), Roblox, Minecraft, Gacha, Squid Game, and a lot more.</p>
 </details> 
@@ -89,17 +70,37 @@
 
  ㅤㅤㅤㅤㅤ   ⩇⩇    ᭡   ㅤㅤㅤㅤ⟢ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𐂯ྀིㅤㅤㅤㅤㅤㅤㅤ⼺
 
+ㅤㅤㅤㅤㅤㅤㅤㅤᶜˡᶦᶜᵏ ᵗʰᵉ ᶠᵒˡˡᵒʷᶦⁿᵍ ʷᵃʳⁿᶦⁿᵍ ᵇᵉᶠᵒʳᵉ ᶦⁿᵗᵉʳᵃᶜᵗᶦⁿᵍ ʷᶦᵗʰ ᵐᵉ
+
+<details align="center">
+<summary><u>✦ <ins>𝗪𝗮𝗿𝗻𝗶𝗻𝗴</ins> ✦</u></summary>
+<br>
+<p>• I'm someone with an identity-crisis, I struggle with finding my identity and tend to change personalities, aesthetic, and characters a lot. 
+  
+ • I'm someone who gets easily irritated and frustrated at things or people who genuinely just annoys me.
+  
+  
+• I usually envy things or even people easily due to certain things, I'm an easy-jealous person along with the thoughts of wanting things or wanting more. 
+
+• I'm not exactly good at handling conversations since I don't understand shit in topics, especially if your referencing anything.
+
+• I can't handle my anger very well and can be both intentionally and unintentionally aggressive. (only happens in rare occasions.) 
+
+• I can get defensive and confrontational at things that makes me uncomfortable or test my patience. 
+
+• I'm really selective on what or who I choose. I'm either careful or just selective on who to let in my circle or picky on making decisions. 
+
+• I'm someone who can get easily attached with anyone who starts getting close or be good friends with me, though I don't linger if you ever choose to leave me, I'm quick to moving on because I'd rather focus on myself and I WILL hold resentment against you if you decided to ever be friends and suddenly abandon me.</p>
+</details>
+
+ㅤㅤㅤㅤ୨˚̣̣̣୧ ㅤㅤㅤㅤㅤㅤ⌣⌣ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⸼ ꒱ა ㅤㅤㅤㅤㅤㅤㅤㅤ. 
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤᵈᵒ  ⁿᵒᵗ  ᶦⁿᵗᵉʳᵃᶜᵗ  ᶦᶠ  ʸᵒᵘ ᶠᶦᵗ ᵃⁿʸ ᵒᶠ ᵗʰᵉ ᶠᵒˡˡᵒʷᶦⁿᵍˢ ᵘⁿᵈᵉʳ ᵗʰᵉ  ᵈⁿᶦ ᶜʳᶦᵗᵉʳᶦᵃ
 
- <details align="center">
+<details align="center">
 <summary><u>✦ <ins>𝗱𝗻𝗶 𝗰𝗿𝗶𝘁𝗲𝗿𝗶𝗮</ins> ✦</u></summary>
 <br>
-<p>• 𝗧.𝗥.𝗔.𝗦.𝗛
-  
-<sub>Transphobic, Racist, Ableist, Sexist, Homophobic.</sub>
-   
-• 𝗧𝗼𝘅𝗶𝗰  𝗦𝗵𝗶𝗽𝗽𝗲𝗿𝘀
+<p>• 𝗧𝗼𝘅𝗶𝗰  𝗦𝗵𝗶𝗽𝗽𝗲𝗿𝘀
    
    <sub>I don't care what your favorite ship is, if you're straight up toxic just don't interact with me.</sub>
 
@@ -125,9 +126,15 @@
 
 • 𝗗𝗿𝗮𝗺𝗮/𝗧𝗼𝘅𝗶𝗰𝗶𝘁𝘆
 
-<sub>Do not ever involve or claim me in any dramas whatsoever, I do not appreciate in getting into any dramas, if I had done or support something problematic that I am oblivious about then just privately talk to me instead of making assumptions.</sub></p>
+<sub>Do not ever involve or claim me in any dramas whatsoever, I do not appreciate in getting into any dramas, if I had done or support something problematic that I am oblivious about then just privately talk to me instead of making assumptions.</sub>
+
+• 𝗩𝗲𝗻𝘁𝗶𝗻𝗴. 
+
+<sub>Do not vent to me, I dislike emotional or personal conversation deeply. I have my own problems and my mental health isn't in a good condition right now. I have an extreme selective empathy so don't expect me to go soft. If you're gonna be friends with me or became close, then always ask first.</p>
 
    </details> 
+
+ㅤㅤㅤ红ㅤㅤㅤ ৎㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𐂯ྀིㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ︶︶
 
 <img width="1000" height="310" alt="1000006857" src="https://github.com/user-attachments/assets/0f67552d-f753-4dd8-8b19-093857ed9733" />
 <h1 align="center">𝗚𝗮𝗺𝗲 𝗢𝘃𝗲𝗿,  𝗡𝗼𝗼𝗯𝘀</h1>
@@ -141,12 +148,14 @@
 ♡╯ㅤㅤㅤㅤI suggest you to interact with me first if you wanna say anything since I'm not really good at starting conversations, it can be awkward when talking with me for the first time, though if we know each other enough then I might be able to be the one who talks first. 
 
 ㅤㅤㅤㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤさㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𓎢𓎟𓎡
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤさㅤㅤㅤㅤㅤㅤ︶︶ㅤㅤㅤㅤㅤ𓎢𓎟𓎡ㅤㅤㅤㅤㅤㅤㅤㅤㅤֺּׅ𓏽⑅
 
 ㅤㅤㅤㅤㅤㅤIf you feel like I'm ignoring you or not responding, it's either I'm feeling awkward or offtab which I take quite long to respond. Feel free to interact. 
 
 
-ㅤㅤ ᥩ  ´ ᩳ `⠀ྀི ܸ
+ㅤㅤ ᥩ  ´ ᩳ `⠀ྀི ܸܸㅤㅤㅤㅤㅤㅤㅤㅤ⌣⌣⌣ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤılıl
+
+ㅤㅤㅤㅤㅤㅤDon't be afraid to interact, I don't really mind that much and I do look forward in meeting other people. 
 
 
 ㅤㅤㅤㅤㅤc+h  freely  unless  dni/dniuid/dniuf/dniuis  is active. 
