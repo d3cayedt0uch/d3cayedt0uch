@@ -93,6 +93,8 @@
 
 • I'm really selective on what or who I choose. I'm either careful or just selective on who to let in my circle or picky on making decisions. 
 
+• I'm a sensitive type of person but not visibly or overly emotional, interact with extra caution. I may not read the room whether you're joking or serious because I mostly take words literally into my mind and I usually get embarrass quickly when making mistakes.
+
 • I'm someone who can get easily attached with anyone who starts getting close or be good friends with me, though I don't linger if you ever choose to leave me, I'm quick to moving on because I'd rather focus on myself and I WILL hold resentment against you if you decided to ever be friends and suddenly abandon me.</p>
 </details>
 
