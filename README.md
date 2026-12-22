@@ -62,7 +62,10 @@
 <br>
 <p>• I kin to Shigaraki very much, I'm literally him. (Psychkin/Fictkon/etc)
 
+
 • I really love cold weather, such as gloomy or rainy days, especially when it's foggy. 
+
+• I'm a Dabi Yumeshipper, as a Shigaraki kin. (Shigadabi) Voidsharing highkey. I love Dabi very much, but this is not direct to any Dabi fictkins/meadiakins, I do not yume with any real Dabi fictkins or so. I can get freaky(mildly) with any close friends who possibly cosplay as Dabi BUT do not mistake my yumeship as applying to any Dabi fictkins/mediakins/cosplayers... etc.
 
 • Fandoms I'm in or at least know about; MHA, KNY, Sonic The Hedgehog, Enept Villainess, Weak Hero, Maze Runner, Avengers(still watching), 4saken(I don't support the devs), Roblox, Minecraft, Gacha, Squid Game, and a lot more.</p>
 </details> 
