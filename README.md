@@ -91,7 +91,7 @@
 
 • I can get defensive and confrontational at things that makes me uncomfortable or test my patience. 
 
-• I'm really selective on what or who I choose. I'm either careful or just selective on who to let in my circle or picky on making decisions. 
+• I'm really selective on what or who I choose. I'm either careful or just selective on who I let in my circle or picky in making decisions. 
 
 • I'm a sensitive type of person but not visibly or overly emotional, interact with extra caution. I may not read the room whether you're joking or serious because I mostly take words literally into my mind and I usually get embarrass quickly when making mistakes.
 
