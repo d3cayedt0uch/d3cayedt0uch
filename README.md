@@ -155,7 +155,7 @@
 ㅤㅤㅤㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤさㅤㅤㅤㅤㅤㅤ︶︶ㅤㅤㅤㅤㅤ𓎢𓎟𓎡ㅤㅤㅤㅤㅤㅤㅤㅤㅤֺּׅ𓏽⑅
 
-ㅤㅤㅤㅤㅤㅤIf you feel like I'm ignoring you or not responding, it's either I'm feeling awkward or offtab which I take quite long to respond. Feel free to interact. 
+ㅤㅤㅤㅤㅤㅤIf you feel like I'm ignoring you or not responding, it's either I'm feeling awkward or offtab which I take quite long to respond. Feel free to interact and c+h freely, there can be times I would approach first if you have c+h on and if I'm interested or simply wanna come over. 
 
 
 ㅤㅤ ᥩ  ´ ᩳ `⠀ྀི ܸܸㅤㅤㅤㅤㅤㅤㅤㅤ⌣⌣⌣ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤılıl
