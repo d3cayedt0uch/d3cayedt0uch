@@ -135,7 +135,7 @@
 
 • 𝗩𝗲𝗻𝘁𝗶𝗻𝗴. 
 
-<sub>Do not vent to me, I dislike emotional or personal conversation deeply. I have my own problems and my mental health isn't in a good condition right now. I have an extreme selective empathy so don't expect me to go soft. If you're gonna be friends with me or became close, then always ask first.</p>
+<sub>Do not vent to me, I dislike emotional or personal conversation deeply. I have my own problems and makes me uncomfortable sometimes. I have an extreme selective empathy so don't expect me to go soft. If you're gonna be friends with me or became close, then always ask first.</p>
 
    </details> 
 
