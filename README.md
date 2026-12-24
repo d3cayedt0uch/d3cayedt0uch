@@ -81,7 +81,8 @@
 <p>• I'm someone with an identity-crisis, I struggle with finding my identity and tend to change personalities, aesthetic, and characters a lot. 
   
  • I'm someone who gets easily irritated and frustrated at things or people who genuinely just annoys me.
-  
+
+• I'm asocial and reclusive, I avoid crowded area or overwhelming conversations without warning. I'm actually avoidant in real life and feel overwhelmed in real time crowded place. I prefer being with around three to four people at limit.
   
 • I usually envy things or even people easily due to certain things, I'm an easy-jealous person along with the thoughts of wanting things or wanting more. 
 
